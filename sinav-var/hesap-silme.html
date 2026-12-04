@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hesap ve Veri Silme – Sınav Var! (EAAApps)</title>
+  <meta name="description" content="Sınav Var! uygulamasında hesabınızı ve verilerinizi nasıl silebileceğiniz, hangi verilerin silindiği ve saklandığı.">
+  <style>
+    :root { --fg:#1d2430; --muted:#5b6575; --line:#e3e7ee; --accent:#1f5fbf; --bg:#ffffff; --soft:#f5f7fa; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg:#e6e9ef; --muted:#a3acba; --line:#2c3340; --accent:#7fb0ff; --bg:#12161d; --soft:#1a1f28; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg);
+           font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+    .eyebrow { color:var(--muted); font-size:14px; margin:0 0 4px; }
+    h1 { font-size: 28px; line-height:1.25; margin: 0 0 12px; }
+    h2 { font-size: 20px; margin: 36px 0 10px; padding-top: 4px; }
+    p, li { margin: 0 0 10px; }
+    ol, ul { padding-left: 22px; margin: 0 0 12px; }
+    .lead { color:var(--muted); margin-bottom: 24px; }
+    .box { background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin: 12px 0; }
+    .path { font-weight:600; }
+    a { color:var(--accent); }
+    code { background:var(--soft); border:1px solid var(--line); border-radius:4px; padding:1px 5px; font-size:15px; }
+    table { width:100%; border-collapse: collapse; margin: 8px 0 12px; font-size:15px; }
+    th, td { text-align:left; vertical-align:top; padding:10px 8px; border-bottom:1px solid var(--line); }
+    th { color:var(--muted); font-weight:600; font-size:14px; }
+    footer { margin-top: 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:16px; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Sınav Var! · Geliştirici: EAAApps</p>
+  <h1>Hesap ve veri silme</h1>
+  <p class="lead">
+    Bu sayfa, Google Play'deki <strong>Sınav Var!</strong> uygulamasında
+    (geliştirici <strong>EAAApps</strong>) oluşturduğunuz hesabı ve ilgili
+    verileri nasıl sildirebileceğinizi açıklar.
+  </p>
+
+  <h2>1. Uygulama içinden silme (anında)</h2>
+  <ol>
+    <li>Sınav Var! uygulamasını açın ve Google hesabınızla giriş yapmış olduğunuzdan emin olun.</li>
+    <li>Alt menüden <span class="path">Ayarlar</span> sekmesine gidin.</li>
+    <li><span class="path">Hesap Yönetimi → Hesabımı ve Verilerimi Sil</span> seçeneğine dokunun.</li>
+    <li>Uyarıyı okuyup <span class="path">Sil</span> ile onaylayın. Güvenlik için Google hesabınızı yeniden seçmeniz istenebilir.</li>
+  </ol>
+  <p>Hesabınız ve cihazdaki kişisel verileriniz hemen silinir; uygulama giriş ekranına döner.</p>
+
+  <h2>2. Uygulama olmadan silme talebi (e-posta)</h2>
+  <p>Uygulama artık cihazınızda yüklü değilse veya giriş yapamıyorsanız silme talebinizi e-postayla iletebilirsiniz:</p>
+  <div class="box">
+    <p><strong>Alıcı:</strong> <a href="mailto:eaaapps@gmail.com?subject=Hesap%20Silme%20Talebi%20-%20S%C4%B1nav%20Var!">eaaapps@gmail.com</a></p>
+    <p><strong>Konu:</strong> Hesap Silme Talebi – Sınav Var!</p>
+    <p style="margin:0"><strong>İçerik:</strong> Uygulamaya giriş yaptığınız Google hesabının e-posta adresi.
+      Kimliğinizi doğrulayabilmemiz için e-postayı mümkünse <em>bu adresten</em> gönderin.</p>
+  </div>
+  <p>Talebiniz en geç <strong>30 gün</strong> içinde işleme alınır; hesabınız silindiğinde e-postayla bilgilendirilirsiniz.</p>
+
+  <h2>Silinen veriler</h2>
+  <table>
+    <tr><th>Veri</th><th>Ne olur?</th></tr>
+    <tr><td>Hesap bilgileri (Google ile girişte alınan ad, e-posta adresi, profil fotoğrafı bağlantısı ve kullanıcı kimliği)</td><td>Kalıcı olarak silinir.</td></tr>
+    <tr><td>Gelir defteri kayıtları, favori kazanımlar, oturum ve “yeni sınav” görüldü bilgileri</td><td>Yalnızca cihazınızda tutulur, sunucumuza gönderilmez. Uygulama içinden silmede hemen silinir; uygulamayı kaldırdığınızda da cihazdan silinir.</td></tr>
+  </table>
+
+  <h2>Saklanan veriler ve süreleri</h2>
+  <table>
+    <tr><th>Veri</th><th>Neden / ne kadar?</th></tr>
+    <tr><td>Uygulama çökme raporları (Firebase Crashlytics)</td><td>Hesabınızla ilişkilendirilmez; hata ayıklama için en fazla 90 gün saklanır, ardından otomatik silinir.</td></tr>
+    <tr><td>Premium abonelik ve ödeme kayıtları</td><td>Google Play tarafından Google'ın kendi politikalarına göre tutulur. Hesabınızı silmek aboneliği iptal etmez; aboneliği Google Play Store → <em>Ödemeler ve abonelikler</em> bölümünden iptal edin.</td></tr>
+    <tr><td>Reklam verileri (AdMob, reklam kimliği)</td><td>Google tarafından işlenir; cihazınızın <em>Ayarlar → Google → Reklamlar</em> bölümünden reklam kimliğinizi silebilirsiniz.</td></tr>
+    <tr><td>Bildirim tercihleri, tema ve ücret tablosu ön belleği</td><td>Kişisel veri değildir, yalnızca cihazınızdadır; uygulamayı kaldırdığınızda silinir.</td></tr>
+  </table>
+
+  <h2>İletişim</h2>
+  <p>Sorularınız için: <a href="mailto:eaaapps@gmail.com">eaaapps@gmail.com</a></p>
+
+  <footer>
+    <p lang="en"><strong>English summary:</strong> To delete your <em>Sınav Var!</em> (developer: EAAApps) account,
+      open the app → Settings → Account Management → “Hesabımı ve Verilerimi Sil”. If you cannot access the app,
+      email <a href="mailto:eaaapps@gmail.com">eaaapps@gmail.com</a> from your Google account address with the subject
+      “Account Deletion Request – Sınav Var!”. Your account data (name, email, profile photo URL, user ID) is deleted
+      within 30 days. Anonymous crash reports are kept for up to 90 days; purchase records are retained by Google Play.</p>
+    <p>Son güncelleme: 4 Aralık 2026</p>
+  </footer>
+</main>
+</body>
+</html>
